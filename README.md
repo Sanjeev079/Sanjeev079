@@ -64,7 +64,7 @@
   <a href="mailto:workwithsanjeev6@gmail.com">
     <img src="https://img.shields.io/badge/Email-workwithsanjeev6@gmail.com-7aa2f7?style=for-the-badge&labelColor=1a1b27&logo=gmail&logoColor=c0caf5" alt="Email" />
   </a>
-  <a href="https://linkedin.com/in/YOUR-LINKEDIN-HANDLE" target="_blank">
+  <a href="https://www.linkedin.com/in/sanjeev-sharma-b33b45369?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-bb9af7?style=for-the-badge&labelColor=1a1b27" alt="LinkedIn" />
   </a>
   <a href="https://instagram.com/_.sanjeevv.__" target="_blank">
